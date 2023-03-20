@@ -22,6 +22,16 @@ src폴더<br>
 > 
 * 정혜린
 > 
+> stock>react>src>Component>**JoinComponent.js** : 회원가입 항목 틀 컴포넌트 + 마이페이지 수정 항목 틀 컴포넌트<br>
+> stock>react>src>Component>**LogoCP.js**: 페이지 좌측 상단 로고<br>
+> stock>react>src>Join>**Join.js** : 회원가입 페이지<br>
+> stock>react>src>Login after>**StartPopup.js** : 게임 시작 페이지에서 환생/현생 선택 팝업창<br>
+> stock>react>src>Login after>**Start.js** : 차트보이는 게임 시작 페이지<br>
+> stock>react>src>Mypage>**ImageCP.js**: 마이페이지 프로필 선택 이미지 컴포넌트<br>
+> stock>react>src>Mypage>**Drop.js** : 탈퇴 팝업창<br>
+> stock>react>src>Mypage>**Mypage.js** : 마이페이지<br>
+> stock>react>src>Mypage>**ProfileImage.js** : 사용자 프로필 이미지 컴포넌트<br>
+> stock>react>src>Mypage>**ProfilePopup.js** : 사용자 프로필 누르면 프로필 이미지 변경할 수 있는 팝업<br>
 
 # 백엔드
 * 김재윤
