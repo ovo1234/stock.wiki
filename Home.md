@@ -59,5 +59,48 @@ routes폴더<br>
 .env : node환경변수 파일
 
 app.js : node 서버가 돌아가면 이 파일이 제일 먼저 돌아간다 서버측의 메인 파일, 서버의 여러가지 설정들이 모여있음
+<br>
 * 이유정
-> 
+
+> config 폴더 <br>
+>  ㄴ config.json : mysql 정보 정리 <br>
+>  ㄴ email.json : 비밀번호 찾기 기능(이메일 보낼 때 이메일 정보) <br>
+
+> models 폴더 (sequelize 모델)<br> 
+> ㄴ Company.js : 회사 데베 모델 <br>
+> ㄴ index.js : sequelize 사용하기 위함. <br>
+> ㄴ Situation.js : 가상 상황 데베 모델 <br>
+> ㄴ User.js : 웹 사이트 유저 데베 모델 <br>
+> ㄴ UserFindPw.js : 유저 비밀번호 찾기 데베 모델 <br>
+
+> route 폴더 <br>
+> ㄴ findPw.js : 비밀번호 찾기 -> 이메일 기능 구현 <br>
+> ㄴ selectPW.js : 비밀번호 찾기 -> 비밀번호 변경 기능 구현 <br>
+> ㄴ startGame.js : 게임 시작하면 데베 생성 기능 구현 <br>
+> ㄴ situation.js : 게임 시작하면 가상 상황 나옴 및 상황에 따른 주가 변동 기능 구현<br>
+> ㄴ random_price.js : 랜덤 주가 변경 기능 구현 <br>
+> ㄴ stockprice.js : 랜덤 주가 변경 기능 라우터 구현 <br>
+> ㄴ random.js : 랜덤 값 변경 기능 구현 <br>
+> ㄴ buyStock.js : 매수 기능 구현 <br>
+> ㄴ sellStock.js : 매도 기능 구현 <br>
+
+> app.js : 서버 실행 및 기능 구현 해주는 중심 파일 <br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
