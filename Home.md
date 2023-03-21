@@ -18,8 +18,18 @@ src폴더<br>
 -> stockChart : 주식 차트 컴포넌트 파일<br>
 <br>
 .env : react환경변수 파일
+
 * 배영혜
 > 
+> public폴더 : 이미지 모든 파일들
+
+> src 폴더<br>
+> 
+> components > Modals > Modal.js : 해당 이미지 누를 시 팝업창 생성<br>
+> components > Modals > Modal.css : 팝업창 css<br>
+> components > Mainpage.js : 메인 페이지<br>
+> components > Mainpage.js : 메인 페이지 css<br>
+
 * 정혜린
 > 
 > stock>react>src>Component>**JoinComponent.js** : 회원가입 항목 틀 컴포넌트 + 마이페이지 수정 항목 틀 컴포넌트<br>
